@@ -52,15 +52,13 @@ Realizado o pagamento, o sistema emite o cupom fiscal que é entregue para o cli
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Clientes:
+ 
             </td>
             <td style="width: 25%; border: 2px solid black;">            
             </td>
             
-            </tr>
-        <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
+ 
             </td>
             <td style="width: 25%; border: 2px solid black;">
                 
@@ -68,7 +66,7 @@ Realizado o pagamento, o sistema emite o cupom fiscal que é entregue para o cli
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
+ 
             </td>
             <td style="width: 25%; border: 2px solid black;">
 
