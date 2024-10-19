@@ -14,49 +14,6 @@
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ 
 # ESCOLA POLITÉCNICA
 
-
-
-## Caso de Uso Expandido:
-
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
-    <thead style="width: 25%; border: 2px solid black;">
-        <th style="width: 25%; border: 2px solid black;">
-            Ator
-        </th>
-        <th style="width: 25%; border: 2px solid black;">
-            Sistema
-        </th>
-    </thead>
-    <tbody style="width: 25%; border: 2px solid black;">
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Clientes:
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-               
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-               
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-
-
 # Título:  _**"SISTEMA DE VENDA DE MEDICAMENTOS"**_
 
 ## Equipe:
@@ -80,4 +37,44 @@ Caso o medicamento seja de outra loja e não seja controlado, o atendente solici
 O cliente vai até o caixa e informa o seu CPF para o atendente do caixa. Os dados da venda e do cliente são conferidos e o caixa inicia a finalização da venda. O pagamento pode ser realizado por meio de Pix, cartão de crédito, cartão de débito ou dinheiro. Caso o pagamento seja feito em dinheiro, o caixa informa o valor recebido e o sistema calcula o troco.
 
 Realizado o pagamento, o sistema emite o cupom fiscal que é entregue para o cliente, juntamente com os medicamentos.
+
+## Caso de Uso Expandido
+
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+    <thead style="width: 25%; border: 2px solid black;">
+        <th style="width: 25%; border: 2px solid black;">
+            Ator
+        </th>
+        <th style="width: 25%; border: 2px solid black;">
+            Sistema
+        </th>
+    </thead>
+    <tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Clientes:
+            </td>
+            <td style="width: 25%; border: 2px solid black;">            
+            </td>
+            
+            </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Atendentes/Cozinheiro/as
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Caixa(Gerentes)
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+
+            </td>
+        </tr>
+    </tbody>
+</table>
+
 
