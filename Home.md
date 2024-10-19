@@ -16,15 +16,15 @@
 
 
 
-## Principais características dos grupos de usuários esperados:
+## Caso de Uso Expandido:
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-            Usuários
+            Ator
         </th>
         <th style="width: 25%; border: 2px solid black;">
-            Descrição
+            Sistema
         </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
@@ -33,7 +33,7 @@
                 Clientes:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os usuários ...
+               
             </td>
         </tr>
         <tr>
@@ -41,9 +41,7 @@
                 Atendentes/Cozinheiro/as
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por receber os pedidos dos clientes e gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo de negócio de atendimento de pedidos de lanches e sejam proficientes em 
-
-informática para realizar suas tarefas diárias.
+               
             </td>
         </tr>
         <tr>
@@ -51,7 +49,7 @@ informática para realizar suas tarefas diárias.
                 Caixa(Gerentes)
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio.  Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
+                
             </td>
         </tr>
     </tbody>
