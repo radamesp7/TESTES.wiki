@@ -52,6 +52,5 @@ Realizado o pagamento, o sistema emite o cupom fiscal que é entregue para o cli
     <tbody style="width: 25%; border: 2px solid black;">
 
     </tbody>
-</table>
 
 
