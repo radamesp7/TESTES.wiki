@@ -50,28 +50,7 @@ Realizado o pagamento, o sistema emite o cupom fiscal que é entregue para o cli
         </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
- 
-            </td>
-            <td style="width: 25%; border: 2px solid black;">            
-            </td>
-            
-            <td style="width: 25%; border: 2px solid black;">
- 
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
- 
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
 
-            </td>
-        </tr>
     </tbody>
 </table>
 
