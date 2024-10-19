@@ -327,10 +327,14 @@ o	Observações.
 
  <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
+    Caso de Uso expandido "Solicitar Lanche":
+
+ <thead style="width: 25%; border: 2px solid black;">
+  <th style="width: 25%; border: 2px solid black;">
     Caso de Uso: Solicitar Lanche <br>
     Atores: Cliente <br>
     Propósito: Registrar um pedido de alimento e/ou bebida. <br>
-    Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o pagamento. <br>
+    Descrição: O Cliente solicita um lanche para consumir, efetuando o pagamento. <br>
     Tipo: Primário, essencial. <br>
     Referência (as funções básicas):  R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
     <br> 
@@ -341,16 +345,16 @@ o	Observações.
   <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
       <thead style="width: 25%; border: 2px solid black;">
           <th style="width: 25%; border: 2px solid black;">
-              Ação do Ator
+              # Ator
           </th>
           <th style="width: 25%; border: 2px solid black;">
-              Resposta do Sistema
+              # Sistema
           </th>
       </thead>
       <tbody style="width: 25%; border: 2px solid black;">
           <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  1 - Chegar no balcão para atendimento
+                  1 - Aproximar ao atendimento
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -358,18 +362,17 @@ o	Observações.
           </tr>
           <tr>
             <td style="width: 25%; border: 2px solid black;">
-              2 - Solicitar lanche do cardápio e, ou bebida
+              2 - Pedir lanche e bebida
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              3 - Informar valor do pedido
+              3 - Informar valor 
             </td>
          </tr>
          <tr>
             <td style="width: 25%; border: 2px solid black;">
-              4 - Pagar o pedido
-            </td>
+              4 - Pagar             </td>
             <td style="width: 25%; border: 2px solid black;">
-              5 - Fornecer recibo
+              5 - Fornecer comprovante
             </td>
         </tr>
         <tr>
@@ -379,7 +382,7 @@ o	Observações.
         </tr>
         <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  6 - No passo 2 e 4 o cliente desiste do pedido.
+                  6 - No passo 2 e 4 o cliente desiste.
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -395,7 +398,7 @@ o	Observações.
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              8 - No passo 2 não tem o lanche
+              8 - No passo 2 não tem lanche e/ou bebida
             </td>
             <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -403,7 +406,6 @@ o	Observações.
         </tr>
       </tbody>
   </table>
-
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
