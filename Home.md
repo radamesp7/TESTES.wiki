@@ -423,67 +423,82 @@ o	Observações.
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              @startuml <br>
-               !theme cloudscape-design <br>
-               <style>  <br>
-               activityDiagram {  <br>
-                    FontName arial  <br>         
-                    FontSize 18 <br>
-               diamond {   <br>
-                    BackgroundColor #007FFF <br>
-                    FontColor White <br>
-                    FontName arial      <br>      
-                    FontSize 25      <br>         
-                } <br>
-                arrow { <br>
-                    FontColor #FF0000     <br>    
-                    FontName arial      <br>      
-                    FontSize 15        <br>       
-                } <br>
-                partition { <br>
-                    FontSize 25       <br>   
-                    RoundCorner 10 <br>
-                    BackgroundColor #F8F8FF <br>
-                } <br>
-                note { <br>
-                    FontColor #000000      <br>  
-                    LineColor #20B2AA       <br>  
-                    BackgroundColor transparent <br>
-                } <br>
-               } <br>
-               document { <br>
-                    LineColor #000000 <br>
-                    RoundCorner 30 <br>
-               } <br>
-               </style> <br>
-' --- Diagrama de Atividades --- <br>
-|Cliente(ator)| <br>
-start <br>
-partition SCL-SCMP{ <br>
-:1 - Chegar no balcão para atendimento; <br>
-:2 - Solicitar lanche do cardápio e, ou bebida; <br>
-|Cliente(ator)| <br>
-if (lanche disponível?) then ([Sim]) <br>
- |Sistema| <br>
- :3 - Informar valor do pedido; <br>
- |Cliente(ator)| <br>
- :4 - Pagar o pedido; <br>
- if (consegue pagar?) then ([Sim]) <br>
-  |Sistema| <br>
-  :5 - Fornecer recibo; <br>
- else ([Não]) <br>
-  |Cliente(ator)| <br>
-  stop <br>
-  note right: Cliente desiste do pedido <br>
- endif <br>
-else ([Não]) <br>
-|Cliente(ator)| <br>
- stop <br>
- note right: Cliente desiste do pedido <br>
-endif <br>
-} <br>
-|Cliente(ator)| <br>
-stop <br>
+              @startuml
+!theme cloudscape-design
+
+<style>
+ activityDiagram {
+ FontColor Black
+ FontName arial
+ FontSize 25
+
+ diamond {
+  BackgroundColor #007FFF
+  FontColor Black
+  FontName arial
+  FontSize 25
+ }
+ arrow {
+  FontColor #FF0000
+  FontName arial
+  FontSize 15
+ }
+ partition {
+  FontSize 30
+  RoundCorner 10
+  FontColor blue
+ }
+ note {
+  FontColor #000000
+  LineColor #20B2AA
+  BackgroundColor transparent
+ }
+}
+
+document {
+ LineColor #000000
+ RoundCorner 20
+}
+
+</style>
+' --- Diagrama de Atividades ---
+ |Cliente(ator)|
+ start
+ partition {
+
+ :Aproximar ao 
+ atendimento;
+ :Pedir lanche 
+ e bebida;
+ |Cliente(ator)|
+
+' --- Verifica se tem o produto ---
+ if (Produto
+  disponível?) then ([Sim])
+  |Sistema|
+  :Informar
+   valor;
+|Cliente(ator)|
+ :
+ Pagar
+ ;
+ else
+ stop
+endif
+
+' --- Verifica se vai ser pago ---
+ if (
+  Pagou
+     ?
+ ) then ([Sim])
+|Sistema|
+ :Fornecer\ncomprovante;
+ else ([Não])
+ endif
+ |Cliente(ator)|
+ stop
+}
+
 @enduml <br> <br>
       </td> <br>
     </tr> <br>
