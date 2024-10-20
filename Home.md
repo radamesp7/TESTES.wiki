@@ -423,87 +423,87 @@ o	Observações.
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              @startuml
-!theme cloudscape-design
+              @startuml <br>
+!theme cloudscape-design <br>
 
-<style>
- activityDiagram {
- FontColor Black
- FontName arial
- FontSize 25
-
- diamond {
-  BackgroundColor #007FFF
-  FontColor Black
-  FontName arial
-  FontSize 25
- }
- arrow {
-  FontColor #FF0000
-  FontName arial
-  FontSize 15
- }
- partition {
-  FontSize 30
-  RoundCorner 10
-  FontColor blue
- }
- note {
-  FontColor #000000
-  LineColor #20B2AA
-  BackgroundColor transparent
- }
-}
-
-document {
- LineColor #000000
- RoundCorner 20
-}
-
-</style>
-' --- Diagrama de Atividades ---
- |Cliente(ator)|
- start
- partition {
-
- :Aproximar ao 
- atendimento;
- :Pedir lanche 
- e bebida;
- |Cliente(ator)|
-
-' --- Verifica se tem o produto ---
- if (Produto
-  disponível?) then ([Sim])
-  |Sistema|
-  :Informar
-   valor;
-|Cliente(ator)|
- :
- Pagar
- ;
- else
- stop
-endif
-
-' --- Verifica se vai ser pago ---
- if (
-  Pagou
-     ?
- ) then ([Sim])
-|Sistema|
- :Fornecer\ncomprovante;
- else ([Não])
- endif
- |Cliente(ator)|
- stop
-}
-
-@enduml <br> <br>
-      </td> <br>
-    </tr> <br>
-  </tbody> <br>
-</table> <br>
+<style> <br>
+ activityDiagram { <br>
+ FontColor Black <br>
+ FontName arial <br>
+ FontSize 25 <br>
+ <br>
+ diamond { <br>
+  BackgroundColor #007FFF <br>
+  FontColor Black <br>
+  FontName arial <br>
+  FontSize 25 <br>
+ } <br>
+ arrow { <br>
+  FontColor #FF0000 <br>
+  FontName arial <br>
+  FontSize 15 <br>
+ } <br>
+ partition { <br>
+  FontSize 30 <br>
+  RoundCorner 10 <br>
+  FontColor blue <br>
+ } <br>
+ note { <br>
+  FontColor #000000 <br>
+  LineColor #20B2AA <br>
+  BackgroundColor transparent <br>
+ } <br>
+} <br>
+ <br>
+document { <br>
+ LineColor #000000 <br>
+ RoundCorner 20 <br>
+} <br>
+ <br>
+</style> <br>
+' --- Diagrama de Atividades --- <br>
+ |Cliente(ator)| <br>
+ start <br>
+ partition { <br>
+ <br>
+ :Aproximar ao  <br>
+ atendimento; <br>
+ :Pedir lanche  <br>
+ e bebida; <br>
+ |Cliente(ator)| <br>
+ <br>
+' --- Verifica se tem o produto --- <br>
+ if (Produto <br>
+  disponível?) then ([Sim]) <br>
+  |Sistema| <br>
+  :Informar <br>
+   valor; <br>
+|Cliente(ator)| <br>
+ : <br>
+ Pagar <br>
+ ; <br>
+ else <br>
+ stop <br>
+endif <br>
+ <br>
+' --- Verifica se vai ser pago --- <br>
+ if ( <br>
+  Pagou <br>
+     ? <br>
+ ) then ([Sim]) <br>
+|Sistema| <br>
+ :Fornecer\ncomprovante; <br>
+ else ([Não]) <br>
+ endif <br>
+ |Cliente(ator)| <br>
+ stop <br>
+} <br>
+ <br>
+@enduml <br> <br> <br>
+      </td> <br> <br>
+    </tr> <br> <br>
+  </tbody> <br> <br>
+</table> <br> <br>
 
 ```diff
 - ATENÇÃO: No exercício "TO" da semana da EFAPI é para desenvolver 3 expanções de Cados de Uso, ou seja, mais dois Casos de Usos expandidos do diagrama geral de Casos de Uso, Item 2.2.1. com seus respectivos diagramas de atividades.
